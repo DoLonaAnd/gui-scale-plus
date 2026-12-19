@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Implementation-Version: 1.0.1
+Implementation-Title: GUI Scale Plus
+FMLCorePlugin: com.claudechat.guiscale.core.GuiScaleCore
+FMLCorePluginContainsFMLMod: true
+

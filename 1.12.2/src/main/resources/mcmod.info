@@ -1,0 +1,8 @@
+[{
+  "modid": "guiscaleplus",
+  "name": "GUI Scale Plus",
+  "description": "ビデオ設定の「GUIの大きさ」を数値入力（例: 3.25）で自由に設定できるようにする。ウィンドウに収まる大きさまで対応。Retina搭載Mac向け。クライアント専用。",
+  "version": "1.0.1",
+  "mcversion": "1.12.2",
+  "authorList": ["Claude"]
+}]
